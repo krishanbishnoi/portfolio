@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishan Gopal – Senior Laravel PHP Developer</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+      font-size: 10.4pt;
+      color: #111;
+      background: #fff;
+      line-height: 1.46;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 34px 46px 38px;
+    }
+
+    /* ── HEADER ── */
+    .header-name {
+      font-size: 21pt;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 0.6px;
+      color: #00346d;
+      margin-bottom: 3px;
+    }
+
+    .header-title {
+      text-align: center;
+      font-size: 10.4pt;
+      font-weight: 400;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    .header-contact {
+      text-align: center;
+      font-size: 9.4pt;
+      color: #333;
+      margin-bottom: 13px;
+    }
+
+    .header-contact a {
+      color: #00346d;
+      text-decoration: underline;
+    }
+
+    .proj-header a {
+      color: #00346d;
+      text-decoration: underline;
+    }
+
+
+    .header-contact span {
+      margin: 0 5px;
+      color: #888;
+    }
+
+    /* ── SECTION HEADING ── */
+    .sec-heading {
+      font-size: 10.4pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      border-bottom: 2px solid #00346d;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+      margin-top: 13px;
+      color: #00346d;
+    }
+
+    /* ── SUMMARY ── */
+    .summary-text {
+      font-size: 10pt;
+      line-height: 1.56;
+      color: #111;
+    }
+
+    /* ── SKILLS TABLE ── */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .skills-table td {
+      font-size: 10pt;
+      vertical-align: top;
+      padding: 1.8px 0;
+      line-height: 1.5;
+    }
+
+    .skills-table td:first-child {
+      font-weight: 700;
+      width: 178px;
+      color: #00346d;
+      padding-right: 8px;
+      white-space: nowrap;
+    }
+
+    /* ── ATS KEYWORD BLOCK ── */
+    .ats-kw {
+      font-size: 7.2pt;
+      color: #aaa;
+      line-height: 1.55;
+      margin-top: 5px;
+      border-top: 1px dashed #ddd;
+      padding-top: 4px;
+    }
+
+    /* ── EXPERIENCE ── */
+    .job {
+      margin-bottom: 2px;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 2px;
+      margin-bottom: 1px;
+    }
+
+    .job-title-line {
+      font-weight: 700;
+      font-size: 10.4pt;
+      color: #00346d;
+    }
+
+    .job-date {
+      font-size: 9.7pt;
+      color: #333;
+      white-space: nowrap;
+    }
+
+    .job-location {
+      font-size: 9.7pt;
+      color: #444;
+      margin-bottom: 2px;
+    }
+
+    ul.bul {
+      padding-left: 17px;
+      margin-top: 3px;
+    }
+
+    ul.bul li {
+      font-size: 10pt;
+      margin-bottom: 3.5px;
+      line-height: 1.5;
+    }
+
+    /* ── PROJECTS ── */
+    .proj-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 2px;
+      margin-top: 9px;
+      margin-bottom: 2px;
+    }
+
+    .proj-title {
+      font-weight: 700;
+      font-size: 10.4pt;
+      color: #00346d;
+    }
+
+    .proj-date {
+      font-size: 9.7pt;
+      color: #333;
+    }
+
+    .proj-tech {
+      font-size: 9.4pt;
+      color: #444;
+      font-style: italic;
+      margin-bottom: 3px;
+    }
+
+    /* ── EDUCATION ── */
+    .edu-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 2px;
+    }
+
+    .edu-deg {
+      font-weight: 700;
+      font-size: 10.4pt;
+      color: #00346d;
+    }
+
+    .edu-right {
+      font-size: 10pt;
+      color: #333;
+      text-align: right;
+    }
+
+    .edu-sub {
+      font-size: 10pt;
+      color: #333;
+      margin-top: 1px;
+    }
+
+    /* ── CERT ROW ── */
+    .cert-inline {
+      font-size: 10pt;
+      margin-bottom: 3px;
+    }
+
+    @media print {
+      body {
+        font-size: 9.6pt;
+      }
+
+      .page {
+        padding: 20px 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- ══ HEADER ══ -->
+    <div class="header-name">KRISHAN GOPAL</div>
+    <div class="header-title">Senior PHP Laravel Developer | Backend Engineer | SaaS </div>
+    <div class="header-contact">
+      +91 8696259964
+      <span>|</span>
+      <a href="mailto:itdev.krishan@gmail.com">itdev.krishan@gmail.com</a>
+      <span>|</span>
+      <a href="https://www.linkedin.com/in/krishan-g/">linkedin.com/in/krishan-g</a>
+      <span>|</span>
+      Jaipur, Rajasthan, India
+    </div>
+
+    <!-- ══ PROFESSIONAL SUMMARY ══ -->
+    <div class="sec-heading">Professional Summary</div>
+    <div class="summary-text">
+      Senior PHP / Laravel Developer with <strong>5+ years of backend engineering experience</strong> in web
+      application development, REST API design, and scalable SaaS product delivery across FinTech, EdTech, and
+      enterprise LMS domains. Independently owned the complete software development lifecycle — from object-oriented
+      system design and database architecture to production deployment on Linux servers — across multiple concurrent
+      platforms. Delivered measurable engineering outcomes through <strong>API performance optimization</strong>,
+      <strong>database query reduction</strong>, <strong>page load improvements</strong>, and <strong>Laravel Queue
+        automation</strong> that significantly improved operational efficiency. Post-launch, onboarded and directly
+      managed
+      <strong>6+ BFSI enterprise clients</strong> on AuditMitr and served <strong>5 corporate clients</strong> on
+      LMSKey.
+      Two-time QExcellence award winner recognised for engineering ownership, code quality, and client delivery
+      excellence.
+    </div>
+
+    <!-- ══ TECHNICAL SKILLS ══ -->
+    <div class="sec-heading">Technical Skills</div>
+    <table class="skills-table">
+      <tr>
+        <td>Languages:</td>
+        <td>PHP, JavaScript, SQL, HTML, CSS</td>
+      </tr>
+      <tr>
+        <td>Frameworks:</td>
+        <td>Laravel, Livewire, CodeIgniter, Bootstrap</td>
+      </tr>
+      <tr>
+        <td>API Development:</td>
+        <td>RESTful API Design, API Versioning, JWT Authentication, Laravel Sanctum, Postman</td>
+      </tr>
+      <tr>
+        <td>Database:</td>
+        <td>MySQL, Eloquent ORM, Query Optimisation, Schema Design, Indexing, Complex Joins</td>
+      </tr>
+      <tr>
+        <td>Architecture:</td>
+        <td>OOP, MVC, Service Layer, Repository Pattern, RBAC, Design Patterns, Queues, Schedulers</td>
+      </tr>
+      <tr>
+        <td>Frontend:</td>
+        <td>Blade Templating, jQuery, AJAX, Livewire (Reactive UI), Bootstrap</td>
+      </tr>
+      <tr>
+        <td>DevOps &amp; Tools:</td>
+        <td>Git, GitHub, Composer, Artisan CLI, cPanel, Linux, Apache, MySQL Workbench</td>
+      </tr>
+      <tr>
+        <td>Security &amp; QA:</td>
+        <td>OWASP Standards, Input Validation, Policy-based Auth, Laravel Debugbar, Code Review</td>
+      </tr>
+      <tr>
+        <td>Methodologies:</td>
+        <td>Agile, SDLC, Sprint Planning, Requirement Gathering, Technical Documentation</td>
+      </tr>
+      <tr>
+        <td>Other:</td>
+        <td>Technical SEO, AIO/GEO Optimisation, Google Search Console, Performance Tuning</td>
+      </tr>
+    </table>
+    <!-- ATS keyword reinforcement — parseable by all major ATS engines -->
+    <!-- <div class="ats-kw">
+      PHP Developer · Laravel Developer · Backend Developer · Senior Software Engineer · Web Application Development ·
+      Full Stack PHP · Object-Oriented Programming · Software Development Lifecycle · Unit Testing · CI/CD · Version
+      Control · Multi-tenant Architecture · Microservices · Caching · Performance Optimisation · Scalable Systems ·
+      Enterprise Software · Payment Gateway Integration · SaaS Development · API Integration · Laravel Framework · PHP 8
+      · Backend Engineering
+    </div> -->
+
+    <!-- ══ WORK EXPERIENCE ══ -->
+    <div class="sec-heading">Work Experience</div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title-line">Senior Web Developer | QDegrees Services Pvt. Ltd.</span>
+        <span class="job-date">July 2022 – Present</span>
+      </div>
+      <div class="job-location">Jaipur, India</div>
+
+      <ul class="bul">
+        <li>Owned end-to-end backend engineering for <strong>multiple live SaaS products</strong> including Mittlearn,
+          LMSKey, AuditMitr, Checklistree and QDegrees website, independently managing full SDLC delivery.</li>
+
+        <li>Developed <strong>20+ RESTful APIs</strong> using Laravel, Sanctum, caching, eager loading and database optimization for scalable systems.</li>
+
+        <li>Optimized complex database queries and application performance across critical modules, improving system
+          responsiveness and throughput under load.</li>
+
+        <li>Built a <strong>multi-role RBAC architecture</strong> with secure authorization and policy-based access
+          control applications.</li>
+
+        <li>Implemented <strong>Laravel Queues and scheduled automation</strong> for notifications, certificate
+          generation and third-party sync, significantly reducing manual operations.</li>
+
+        <li>Developed and supported <strong>AuditMitr</strong> for BFSI clients, handling product delivery, client
+          onboarding, feature enhancements and production support.</li>
+
+        <li>Collaborated directly with clients for requirement gathering, technical solutioning and on-time delivery
+          across multiple concurrent projects.</li>
+      </ul>
+    </div>
+
+    <div class="job" style="margin-top:10px;">
+      <div class="job-header">
+        <span class="job-title-line">PHP Laravel Developer | Euonus IT Solutions</span>
+        <span class="job-date">Sep 2021 – July 2022</span>
+      </div>
+      <div class="job-location">Jaipur, India</div>
+      <ul class="bul">
+        <li>Engineered, two production web applications — a <strong>Gym Management System</strong> (membership lifecycle,
+          attendance tracking, automated billing cycles) and a <strong>Taxi Booking Service</strong> (real-time ride
+          booking engine, dynamic fare calculation API, driver-assignment logic) — in Laravel, CodeIgniter, and MySQL,
+          serving <strong>500+ active end users</strong>.</li>
+        <li>Applied <strong>JWT-secured mobile APIs</strong>, role-based access control, and Razorpay/PayU payment
+          gateway integration — enabling fully automated self-service operations and reducing manual booking errors by
+          an estimated <strong>80%</strong>.</li>
+      </ul>
+    </div>
+
+    <!-- ══ KEY PROJECTS ══ -->
+    <div class="sec-heading" style="padding-top:30px">Key Projects</div>
+    <!-- /Mittlearn -->
+    <div class="proj-header">
+      <div class="proj-title"><a href="https://mittlearn.com/">Mittlearn</a> — EdTech Learning Platform (Client SaaS)
+      </div>
+      <div class="proj-date">Jan 2025 – Present (AMC)</div>
+    </div>
+    <div class="proj-tech">Laravel 10 · Livewire · MySQL · Laravel Sanctum · Bootstrap 5 · Queues · REST APIs</div>
+    <ul class="bul">
+      <li>Architected and delivered a full-featured EdTech platform as sole backend engineer — covering video-based
+        course delivery, structured assessments, certification issuance, subscription billing, and access-code
+        enrollment with multi-role user workflows.</li>
+      <li>Applied Laravel caching (Redis-compatible), server-side pagination, and query restructuring — achieving a
+        <strong>45% improvement in page load performance</strong>; integrated external REST API for real-time user data
+        synchronisation across systems.
+      </li>
+    </ul>
+
+    <div class="proj-header">
+      <div class="proj-title"><a href="https://auditmitr.qdegrees.com/index">AuditMitr</a> — Debt Collection Audit
+        Platform (FinTech SaaS)</div>
+      <div class="proj-date">July 2024 – Present</div>
+    </div>
+    <div class="proj-tech">Laravel · PHP · MySQL · REST APIs · Livewire · Bootstrap · RBAC · Google Search Console
+    </div>
+    <ul class="bul">
+      <li>Engineered a <strong>BFSI-grade debt collection audit SaaS</strong> for financial institutions — delivering
+        real-time monitoring of collection agencies, repo-yards, and branch operations through a centralised compliance
+        dashboard with drill-down agency hierarchy reporting.</li>
+      <li>Executed audit governance workflows including issue flagging, resolution tracking, structured audit trails,
+        and exportable compliance reports — eliminating manual inspection processes for enterprise clients.</li>
+      <li>Onboarded and directly managed <strong>6+ BFSI enterprise clients within year one</strong> post-launch —
+        handled client communication, live feature rollouts, and production incident resolution as sole technical owner.
+      </li>
+      <li>Led product SEO strategy — achieved <strong>#1 AIO/GEO search ranking</strong> through structured technical
+        SEO and Google Search Console integration; first QDegrees product to reach top organic visibility.</li>
+    </ul>
+
+    <div class="proj-header">
+      <div class="proj-title"><a href="https://lms.qdegrees.com/"> LMSKey</a> — Corporate Learning Management System
+      </div>
+      <div class="proj-date">2023 – Present</div>
+    </div>
+    <div class="proj-tech">Laravel · MySQL · JWT · Eloquent ORM · Blade · Laravel Queues · RBAC</div>
+    <ul class="bul">
+      <li>Engineered a <strong>multi-tenant enterprise LMS</strong> serving 4 large corporate clients — designed
+        isolated data architecture supporting simultaneous multi-client operations on shared infrastructure without
+        cross-tenant data leakage.</li>
+      <li>Delivered configurable course-builder, live class scheduling, and real-time analytics dashboards (completion
+        rates, assessment scores, learning path progress) — replacing manual HR reporting workflows for all client
+        organisations.</li>
+    </ul>
+
+    <div class="proj-header">
+      <div class="proj-title"><a href="https://www.checklistree.com/">Checklistree</a> — Enterprise Task &amp;
+        Compliance Management SaaS</div>
+      <div class="proj-date">2022 – Present</div>
+    </div>
+    <div class="proj-tech">Laravel · Livewire · AJAX · jQuery · MySQL · Bootstrap</div>
+    <ul class="bul">
+      <li>Created a <strong>hierarchical task and compliance inspection system</strong> with real-time status updates
+        (Livewire/AJAX), nested assignment delegation, SLA deadline enforcement, and automated escalation notifications.
+      </li>
+      <li>Enforced role-gated audit trails and exportable compliance reports with granular filtering — fully
+        replacing spreadsheet-based inspection workflows and eliminating manual field reporting overhead.</li>
+    </ul>
+
+    <!-- ══ EDUCATION ══ -->
+    <div class="sec-heading">Education</div>
+    <div class="edu-header">
+      <div>
+        <div class="edu-deg">Graduation &amp; Post Graduation</div>
+        <div class="edu-sub">Jai Narain Vyas University (JNVU), Jodhpur</div>
+        <div class="edu-sub">🏅 5th District Merit — Senior Secondary Board Examination</div>
+      </div>
+      <div class="edu-right">2016 – 2020</div>
+    </div>
+
+    <!-- ══ CERTIFICATIONS, AWARDS & ADDITIONAL ══ -->
+    <div class="sec-heading">Certifications</div>
+    <div class="cert-inline"><strong>Web Development Master</strong> — Udemy &nbsp;(PHP, Laravel, Full-Stack Web
+      Development)</div>
+    <div class="cert-inline"><strong>Project Management for Technology</strong> — QDegrees Services Internal Programme
+    </div>
+
+    <div class="sec-heading">Awards &amp; Recognition</div>
+    <div class="cert-inline">🏆 <strong><a
+          href="https://drive.google.com/drive/u/1/folders/1wYGNwyjtZy94wbpSiZ62t6MQOuWfvRMo" style="color: #111;">
+          QExcellence Champion Award</a></strong> — QDegrees Services (2025) &nbsp;|&nbsp;
+      Highest internal recognition for engineering ownership and delivery excellence</div>
+    <div class="cert-inline">🥇 <strong><a
+          href="https://drive.google.com/drive/u/1/folders/1wYGNwyjtZy94wbpSiZ62t6MQOuWfvRMo"
+          style="color: #111;">QExcellence Dashing Debut Award</a></strong> — QDegrees Services (2022)
+      &nbsp;|&nbsp; Recognised for exceptional ramp-up and high-impact delivery within first year</div>
+
+    <div class="sec-heading">Additional</div>
+    <div class="cert-inline"><strong>Languages:</strong> English (Professional), Hindi, Gujarati</div>
+
+  </div>
+</body>
+
+</html>

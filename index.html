@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishan Gopal — Senior PHP Laravel Developer | Backend Engineer</title>
+  <meta name="description" content="Krishan Gopal is a Senior PHP / Laravel developer with 5+ years of experience building scalable SaaS products, REST APIs and enterprise platforms across FinTech, EdTech and LMS domains." />
+  <meta name="author" content="Krishan Gopal" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Krishan Gopal — Senior PHP Laravel Developer" />
+  <meta property="og:description" content="Backend engineer building scalable Laravel SaaS products, REST APIs and enterprise platforms. 5+ years across FinTech, EdTech and LMS." />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Krishan Gopal — Senior PHP Laravel Developer" />
+  <meta name="twitter:description" content="Backend engineer building scalable Laravel SaaS products, REST APIs and enterprise platforms." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1020'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%237cc4ff'%3EKG%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --bg-2: #0f1630;
+      --surface: #131b38;
+      --surface-2: #19224a;
+      --border: rgba(255,255,255,.08);
+      --border-strong: rgba(255,255,255,.16);
+      --text: #e8ecf8;
+      --muted: #9aa5c4;
+      --accent: #7cc4ff;
+      --accent-2: #a78bfa;
+      --ok: #5eead4;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --font: 'Inter','Manrope','Plus Jakarta Sans','Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;
+      --mono: ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace;
+      --shadow: 0 20px 50px -20px rgba(0,0,0,.6);
+      --ease: cubic-bezier(.2,.7,.2,1);
+      --max: 1120px;
+    }
+    *,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      font-family: var(--font); background: var(--bg); color: var(--text);
+      line-height: 1.65; font-size: 16px; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background:
+        radial-gradient(700px 420px at 85% -5%, rgba(124,196,255,.13), transparent 60%),
+        radial-gradient(600px 400px at -5% 30%, rgba(167,139,250,.10), transparent 60%);
+    }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    img, svg { display: block; max-width: 100%; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+    .container { width: min(var(--max), 100% - 48px); margin-inline: auto; }
+    section { padding: 96px 0; }
+    .skip { position: absolute; left: -999px; top: 8px; background: var(--accent); color: #04101f; padding: 8px 14px; border-radius: 8px; z-index: 200; font-weight: 600; }
+    .skip:focus { left: 8px; }
+
+    /* Type */
+    .eyebrow { font-family: var(--mono); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+    h2.title { font-size: clamp(1.8rem, 3.4vw, 2.5rem); line-height: 1.15; letter-spacing: -.02em; font-weight: 700; margin-bottom: 14px; }
+    .lead { color: var(--muted); max-width: 62ch; }
+    .sec-head { margin-bottom: 48px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px;
+      font-weight: 600; font-size: .95rem; border: 1px solid var(--border-strong); cursor: pointer;
+      transition: transform .25s var(--ease), background .25s, border-color .25s, box-shadow .25s; font-family: inherit; color: var(--text); background: transparent;
+    }
+    .btn:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), #5aa6f5); color: #04101f; border-color: transparent; }
+    .btn-primary:hover { box-shadow: 0 10px 30px -8px rgba(124,196,255,.55); border-color: transparent; }
+    .btn svg { width: 18px; height: 18px; }
+
+    /* Nav */
+    header.nav { position: fixed; top: 0; inset-inline: 0; z-index: 100; transition: background .3s, border-color .3s, backdrop-filter .3s; border-bottom: 1px solid transparent; }
+    header.nav.scrolled { background: rgba(11,16,32,.8); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-color: var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .logo { font-weight: 700; letter-spacing: -.01em; display: flex; align-items: center; gap: 10px; }
+    .logo-mark { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font-size: .8rem; font-weight: 800; color: #04101f; background: linear-gradient(135deg, var(--accent), var(--accent-2)); }
+    .nav-links { display: flex; gap: 6px; align-items: center; }
+    .nav-links a { padding: 8px 14px; border-radius: 999px; font-size: .92rem; color: var(--muted); transition: color .2s, background .2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); background: rgba(255,255,255,.06); }
+    .nav-links a.nav-cta { color: #04101f; background: var(--accent); font-weight: 600; margin-left: 6px; }
+    .nav-links a.nav-cta:hover { background: #a2d6ff; }
+    .menu-btn { display: none; background: none; border: 1px solid var(--border-strong); color: var(--text); width: 42px; height: 42px; border-radius: 12px; cursor: pointer; place-items: center; }
+    .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 18px; height: 2px; background: currentColor; border-radius: 2px; position: relative; transition: transform .3s var(--ease), background .2s; }
+    .menu-btn span::before, .menu-btn span::after { content: ""; position: absolute; left: 0; }
+    .menu-btn span::before { top: -6px; } .menu-btn span::after { top: 6px; }
+    .menu-btn[aria-expanded="true"] span { background: transparent; }
+    .menu-btn[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
+    .menu-btn[aria-expanded="true"] span::after { transform: translateY(-6px) rotate(-45deg); }
+
+    /* Hero */
+    .hero { min-height: 100svh; display: flex; align-items: center; padding: 120px 0 72px; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 56px; align-items: center; }
+    .status { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; border: 1px solid var(--border-strong); border-radius: 999px; font-size: .82rem; color: var(--muted); margin-bottom: 24px; background: rgba(255,255,255,.03); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 0 rgba(94,234,212,.6); animation: pulse 2.2s infinite; }
+    @keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(94,234,212,0); } 100% { box-shadow: 0 0 0 0 rgba(94,234,212,0); } }
+    .hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.05; letter-spacing: -.035em; font-weight: 800; }
+    .grad { background: linear-gradient(120deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .role { font-size: clamp(1.05rem, 2vw, 1.3rem); color: var(--muted); margin: 16px 0 20px; font-weight: 500; }
+    .hero p.intro { color: var(--muted); max-width: 58ch; margin-bottom: 28px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+    .chip { font-family: var(--mono); font-size: .78rem; padding: 5px 12px; border-radius: 999px; background: rgba(124,196,255,.08); border: 1px solid rgba(124,196,255,.2); color: #bfe1ff; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .social { display: flex; gap: 10px; margin-top: 28px; }
+    .icon-link { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; border: 1px solid var(--border-strong); color: var(--muted); transition: all .25s var(--ease); }
+    .icon-link:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-2px); }
+    .icon-link svg { width: 18px; height: 18px; }
+
+    .hero-card { position: relative; background: linear-gradient(160deg, var(--surface-2), var(--surface)); border: 1px solid var(--border); border-radius: 24px; padding: 28px; box-shadow: var(--shadow); }
+    .hero-card::before { content: ""; position: absolute; inset: -1px; border-radius: 24px; padding: 1px; background: linear-gradient(160deg, rgba(124,196,255,.5), transparent 40%, rgba(167,139,250,.35)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+    .avatar { width: 84px; height: 84px; border-radius: 22px; display: grid; place-items: center; font-size: 1.9rem; font-weight: 800; letter-spacing: -.02em; color: #04101f; background: linear-gradient(135deg, var(--accent), var(--accent-2)); margin-bottom: 20px; }
+    .hero-card h3 { font-size: 1.15rem; }
+    .hero-card .sub { color: var(--muted); font-size: .9rem; margin-bottom: 20px; }
+    .facts { display: grid; gap: 12px; border-top: 1px solid var(--border); padding-top: 18px; }
+    .facts li { display: flex; justify-content: space-between; gap: 12px; font-size: .9rem; }
+    .facts li span:first-child { color: var(--muted); }
+    .facts li span:last-child { font-weight: 600; text-align: right; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; }
+    .about-grid p { color: var(--muted); margin-bottom: 16px; }
+    .about-grid p strong { color: var(--text); font-weight: 600; }
+    .focus-list { display: grid; gap: 14px; }
+    .focus { padding: 18px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); transition: border-color .25s, transform .25s var(--ease); }
+    .focus:hover { border-color: var(--border-strong); transform: translateX(4px); }
+    .focus h3 { font-size: 1rem; margin-bottom: 4px; }
+    .focus p { font-size: .9rem; margin: 0; }
+
+    /* Skills */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; transition: transform .3s var(--ease), border-color .3s, box-shadow .3s; }
+    .card:hover { transform: translateY(-4px); border-color: var(--border-strong); box-shadow: var(--shadow); }
+    .card h3 { font-size: 1rem; margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
+    .card h3 i { width: 8px; height: 8px; border-radius: 3px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); display: inline-block; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag { font-size: .8rem; padding: 4px 11px; border-radius: 8px; background: rgba(255,255,255,.05); border: 1px solid var(--border); color: #cdd6f0; }
+
+    /* Timeline */
+    .timeline { position: relative; display: grid; gap: 28px; padding-left: 34px; }
+    .timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--accent), var(--accent-2), transparent); border-radius: 2px; }
+    .job { position: relative; }
+    .job::before { content: ""; position: absolute; left: -34px; top: 28px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+    .job-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-bottom: 4px; }
+    .job-top h3 { font-size: 1.15rem; }
+    .date { font-family: var(--mono); font-size: .8rem; color: var(--accent); padding-top: 4px; }
+    .company { color: var(--muted); font-size: .92rem; margin-bottom: 14px; }
+    .bullets { display: grid; gap: 10px; margin-bottom: 18px; }
+    .bullets li { position: relative; padding-left: 20px; color: #c3cbe3; font-size: .95rem; }
+    .bullets li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 2px; background: var(--accent); }
+    .bullets strong { color: var(--text); font-weight: 600; }
+
+    /* Projects */
+    .proj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .proj { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+    .proj-visual { height: 128px; position: relative; display: flex; align-items: flex-end; padding: 16px 22px; overflow: hidden; border-bottom: 1px solid var(--border); }
+    .proj-visual::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 26px 26px; mask-image: linear-gradient(#000, transparent 95%); -webkit-mask-image: linear-gradient(#000, transparent 95%); }
+    .proj-visual .glyph { position: absolute; right: -10px; top: -22px; font-size: 6.5rem; font-weight: 800; letter-spacing: -.05em; opacity: .13; user-select: none; }
+    .proj-visual .badge { position: relative; font-family: var(--mono); font-size: .72rem; padding: 4px 10px; border-radius: 999px; background: rgba(11,16,32,.7); border: 1px solid var(--border-strong); }
+    .v1 { background: linear-gradient(135deg, #1d3a8a, #0f1630 70%); }
+    .v2 { background: linear-gradient(135deg, #5b21b6, #0f1630 70%); }
+    .v3 { background: linear-gradient(135deg, #0f766e, #0f1630 70%); }
+    .v4 { background: linear-gradient(135deg, #9a3412, #0f1630 70%); }
+    .proj-body { padding: 24px; display: flex; flex-direction: column; flex: 1; }
+    .proj-body h3 { font-size: 1.15rem; margin-bottom: 2px; }
+    .proj-kind { color: var(--accent); font-size: .85rem; margin-bottom: 12px; }
+    .proj-body p { color: var(--muted); font-size: .92rem; margin-bottom: 14px; }
+    .proj-body .bullets { margin-bottom: 18px; }
+    .proj-body .tags { margin-top: auto; margin-bottom: 18px; }
+    .proj-link { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: .9rem; color: var(--accent); }
+    .proj-link svg { width: 16px; height: 16px; transition: transform .25s var(--ease); }
+    .proj-link:hover svg { transform: translate(3px, -3px); }
+    .period { font-family: var(--mono); font-size: .76rem; color: var(--muted); margin-bottom: 10px; }
+
+    /* Highlights */
+    .hl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .hl { padding: 24px; }
+    .hl .big { font-size: 2rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; margin-bottom: 8px; }
+    .hl p { color: var(--muted); font-size: .9rem; }
+    .awards { margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+    .award { display: flex; gap: 16px; align-items: flex-start; }
+    .award .ic { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: rgba(124,196,255,.1); color: var(--accent); }
+    .award .ic svg { width: 22px; height: 22px; }
+    .award h3 { font-size: 1rem; margin-bottom: 2px; }
+    .award p { color: var(--muted); font-size: .88rem; }
+    .edu { margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+    .edu .card h3 { margin-bottom: 8px; }
+    .edu .card p { color: var(--muted); font-size: .9rem; }
+
+    /* Contact */
+    .contact-box { position: relative; overflow: hidden; border-radius: 28px; padding: clamp(32px, 6vw, 64px); border: 1px solid var(--border-strong); background: linear-gradient(145deg, var(--surface-2), var(--surface)); }
+    .contact-box::after { content: ""; position: absolute; width: 420px; height: 420px; right: -120px; top: -160px; background: radial-gradient(circle, rgba(124,196,255,.22), transparent 65%); pointer-events: none; }
+    .contact-box h2 { font-size: clamp(2rem, 4.5vw, 3.2rem); letter-spacing: -.03em; line-height: 1.1; margin-bottom: 14px; position: relative; }
+    .contact-box > p { color: var(--muted); max-width: 54ch; margin-bottom: 30px; position: relative; }
+    .contact-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 30px; position: relative; }
+    .contact-item { display: flex; gap: 14px; align-items: center; padding: 16px 18px; border-radius: var(--radius-sm); background: rgba(11,16,32,.55); border: 1px solid var(--border); transition: border-color .25s, transform .25s var(--ease); min-width: 0; }
+    .contact-item:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .contact-item svg { flex: none; width: 20px; height: 20px; color: var(--accent); }
+    .contact-item small { display: block; color: var(--muted); font-size: .75rem; }
+    .contact-item span { font-size: .92rem; font-weight: 500; overflow-wrap: anywhere; }
+
+    /* Footer */
+    footer { border-top: 1px solid var(--border); padding: 36px 0; }
+    .foot { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; }
+    .foot p { color: var(--muted); font-size: .88rem; }
+    .foot strong { color: var(--text); }
+    .foot-right { display: flex; align-items: center; gap: 10px; }
+    .to-top { width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--border-strong); background: transparent; color: var(--text); cursor: pointer; display: grid; place-items: center; transition: all .25s var(--ease); }
+    .to-top:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-3px); }
+    .to-top svg { width: 18px; height: 18px; }
+
+    /* Reveal */
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+    .reveal.in { opacity: 1; transform: none; }
+    .no-js .reveal { opacity: 1; transform: none; }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .hero-card { max-width: 440px; }
+      .proj-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 780px) {
+      section { padding: 72px 0; }
+      .menu-btn { display: grid; }
+      .nav-links { position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; align-items: stretch; padding: 14px 24px 22px; background: rgba(11,16,32,.97); border-bottom: 1px solid var(--border); transform: translateY(-12px); opacity: 0; visibility: hidden; transition: all .3s var(--ease); }
+      .nav-links.open { transform: none; opacity: 1; visibility: visible; }
+      .nav-links a { padding: 12px 14px; }
+      .nav-links a.nav-cta { margin: 8px 0 0; text-align: center; }
+      header.nav.menu-open { background: rgba(11,16,32,.97); }
+    }
+    @media (max-width: 480px) {
+      .container { width: calc(100% - 36px); }
+      .btn { width: 100%; justify-content: center; }
+      .timeline { padding-left: 26px; }
+      .job::before { left: -26px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+    @media print { header.nav, .to-top { display: none; } body { background: #fff; color: #000; } }
+  </style>
+</head>
+<body class="no-js">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Krishan Gopal — home"><span class="logo-mark">KG</span><span>Krishan Gopal</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#highlights">Highlights</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <div class="status"><span class="dot" aria-hidden="true"></span> Open to new opportunities &amp; freelance projects</div>
+          <h1 id="hero-title">Hi, I'm <span class="grad">Krishan Gopal</span>.<br />I build scalable Laravel products.</h1>
+          <p class="role">Senior PHP Laravel Developer · Backend Engineer · SaaS</p>
+          <p class="intro">5+ years of backend engineering across FinTech, EdTech and enterprise LMS. I own the full lifecycle — from system and database design to REST APIs and Linux deployment — and focus on performance, clean architecture and reliable delivery.</p>
+          <ul class="chips" aria-label="Core expertise">
+            <li class="chip">Laravel</li><li class="chip">PHP</li><li class="chip">REST APIs</li><li class="chip">MySQL</li><li class="chip">Livewire</li><li class="chip">Queues</li><li class="chip">RBAC</li>
+          </ul>
+          <div class="cta-row">
+            <a href="#projects" class="btn btn-primary">View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+            <a href="resume.html" class="btn" download="Krishan-Gopal-Resume.html">Download Resume
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a>
+          </div>
+          <div class="social">
+            <a class="icon-link" href="https://www.linkedin.com/in/krishan-g/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9.75h4V21H3V9.75zM9.75 9.75h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.66 4.8 6.13V21h-4v-5.02c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4V9.75z"/></svg></a>
+            <a class="icon-link" href="mailto:itdev.krishan@gmail.com" aria-label="Send email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile snapshot">
+          <div class="avatar" aria-hidden="true"><img src="kg-profile.png" alt="kg"></div>
+          <h3>Krishan Gopal</h3>
+          <p class="sub">Senior Web Developer · QDegrees Services</p>
+          <ul class="facts">
+            <li><span>Experience</span><span>5+ years</span></li>
+            <li><span>Domains</span><span>FinTech · EdTech · LMS</span></li>
+            <li><span>Live SaaS products</span><span>Mittlearn, AuditMitr, LMSKey, Checklistree</span></li>
+            <li><span>Location</span><span>Jaipur, India</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="eyebrow">01 — About</p>
+          <h2 class="title" id="about-title">Backend engineer who owns the outcome</h2>
+        </div>
+        <div class="about-grid">
+          <div class="reveal">
+            <p>I'm a <strong>Senior PHP / Laravel developer</strong> with over five years of experience building web applications, REST APIs and SaaS products. At QDegrees Services I independently own the software lifecycle for several concurrent platforms — object-oriented system design, database architecture, development and production deployment on Linux servers.</p>
+            <p>I care about measurable engineering outcomes: <strong>API performance optimisation</strong>, <strong>database query reduction</strong>, faster page loads and <strong>Laravel Queue automation</strong> that removes manual operational work.</p>
+            <p>After launch I stay close to the product — I onboarded and directly managed <strong>6+ BFSI enterprise clients</strong> on AuditMitr and served corporate clients on LMSKey. I'm a two-time QExcellence award winner, recognised for engineering ownership, code quality and client delivery.</p>
+          </div>
+          <div class="focus-list reveal">
+            <div class="focus"><h3>Problems I solve</h3><p>Slow, query-heavy applications; manual and spreadsheet-driven workflows; multi-role access control; third-party integrations.</p></div>
+            <div class="focus"><h3>How I work</h3><p>Requirement gathering with clients, clean service-layer architecture, secure-by-default code and on-time delivery across parallel projects.</p></div>
+            <div class="focus"><h3>Domains</h3><p>FinTech (BFSI audit), EdTech and corporate learning, enterprise compliance and task management.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="eyebrow">02 — Technical Skills</p>
+          <h2 class="title" id="skills-title">Tools I work with</h2>
+          <p class="lead">A backend-first stack, organised by what it's used for.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="card reveal"><h3><i></i>Languages</h3><div class="tags"><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">HTML</span><span class="tag">CSS</span></div></article>
+          <article class="card reveal"><h3><i></i>Frameworks</h3><div class="tags"><span class="tag">Laravel</span><span class="tag">Livewire</span><span class="tag">CodeIgniter</span><span class="tag">Bootstrap</span></div></article>
+          <article class="card reveal"><h3><i></i>API Development</h3><div class="tags"><span class="tag">RESTful API Design</span><span class="tag">API Versioning</span><span class="tag">JWT Authentication</span><span class="tag">Laravel Sanctum</span><span class="tag">Postman</span></div></article>
+          <article class="card reveal"><h3><i></i>Database</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">Eloquent ORM</span><span class="tag">Query Optimisation</span><span class="tag">Schema Design</span><span class="tag">Indexing</span><span class="tag">Complex Joins</span></div></article>
+          <article class="card reveal"><h3><i></i>Architecture</h3><div class="tags"><span class="tag">OOP</span><span class="tag">MVC</span><span class="tag">Service Layer</span><span class="tag">Repository Pattern</span><span class="tag">RBAC</span><span class="tag">Design Patterns</span><span class="tag">Queues</span><span class="tag">Schedulers</span></div></article>
+          <article class="card reveal"><h3><i></i>Frontend</h3><div class="tags"><span class="tag">Blade Templating</span><span class="tag">jQuery</span><span class="tag">AJAX</span><span class="tag">Livewire (Reactive UI)</span><span class="tag">Bootstrap</span></div></article>
+          <article class="card reveal"><h3><i></i>DevOps &amp; Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Composer</span><span class="tag">Artisan CLI</span><span class="tag">cPanel</span><span class="tag">Linux</span><span class="tag">Apache</span><span class="tag">MySQL Workbench</span></div></article>
+          <article class="card reveal"><h3><i></i>Security &amp; QA</h3><div class="tags"><span class="tag">OWASP Standards</span><span class="tag">Input Validation</span><span class="tag">Policy-based Auth</span><span class="tag">Laravel Debugbar</span><span class="tag">Code Review</span></div></article>
+          <article class="card reveal"><h3><i></i>Methodologies &amp; Other</h3><div class="tags"><span class="tag">Agile</span><span class="tag">SDLC</span><span class="tag">Sprint Planning</span><span class="tag">Requirement Gathering</span><span class="tag">Technical Documentation</span><span class="tag">Technical SEO</span><span class="tag">AIO/GEO Optimisation</span><span class="tag">Google Search Console</span><span class="tag">Performance Tuning</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="eyebrow">03 — Experience</p>
+          <h2 class="title" id="exp-title">Professional experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="card job reveal">
+            <div class="job-top"><h3>Senior Web Developer</h3><span class="date">July 2022 — Present</span></div>
+            <p class="company">QDegrees Services Pvt. Ltd. · Jaipur, India</p>
+            <ul class="bullets">
+              <li>Owned end-to-end backend engineering for <strong>multiple live SaaS products</strong> — Mittlearn, LMSKey, AuditMitr, Checklistree and the QDegrees website — independently managing full SDLC delivery.</li>
+              <li>Developed <strong>20+ RESTful APIs</strong> with Laravel and Sanctum, using caching, eager loading and database optimisation for scalable systems.</li>
+              <li>Optimised complex database queries and application performance across critical modules, improving responsiveness and throughput under load.</li>
+              <li>Built a <strong>multi-role RBAC architecture</strong> with secure authorisation and policy-based access control.</li>
+              <li>Implemented <strong>Laravel Queues and scheduled automation</strong> for notifications, certificate generation and third-party sync, significantly reducing manual operations.</li>
+              <li>Developed and supported <strong>AuditMitr</strong> for BFSI clients — product delivery, client onboarding, feature enhancements and production support.</li>
+              <li>Worked directly with clients on requirement gathering and technical solutioning, delivering on time across concurrent projects.</li>
+            </ul>
+            <div class="tags"><span class="tag">Laravel</span><span class="tag">Livewire</span><span class="tag">MySQL</span><span class="tag">Sanctum</span><span class="tag">Queues</span><span class="tag">RBAC</span><span class="tag">Linux</span></div>
+          </article>
+
+          <article class="card job reveal">
+            <div class="job-top"><h3>PHP Laravel Developer</h3><span class="date">Sep 2021 — July 2022</span></div>
+            <p class="company">Euonus IT Solutions · Jaipur, India</p>
+            <ul class="bullets">
+              <li>Built two production web applications: a <strong>Gym Management System</strong> (membership lifecycle, attendance tracking, automated billing cycles) and a <strong>Taxi Booking Service</strong> (ride booking engine, dynamic fare calculation API, driver-assignment logic), serving <strong>500+ active end users</strong>.</li>
+              <li>Implemented <strong>JWT-secured mobile APIs</strong>, role-based access control and Razorpay / PayU payment gateway integration, enabling automated self-service operations and reducing manual booking errors by an estimated <strong>80%</strong>.</li>
+            </ul>
+            <div class="tags"><span class="tag">Laravel</span><span class="tag">CodeIgniter</span><span class="tag">MySQL</span><span class="tag">JWT</span><span class="tag">Razorpay</span><span class="tag">PayU</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" aria-labelledby="proj-title">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="eyebrow">04 — Featured Projects</p>
+          <h2 class="title" id="proj-title">Products I've built and shipped</h2>
+          <p class="lead">Live SaaS platforms delivered at QDegrees Services, each with its own client base and domain.</p>
+        </div>
+        <div class="proj-grid">
+          <article class="card proj reveal">
+            <div class="proj-visual v1"><span class="glyph" aria-hidden="true">M</span><span class="badge">EdTech · Client SaaS</span></div>
+            <div class="proj-body">
+              <p class="period">Jan 2025 — Present (AMC)</p>
+              <h3>Mittlearn</h3>
+              <p class="proj-kind">EdTech Learning Platform</p>
+              <p>Full-featured learning platform where I was the sole backend engineer.</p>
+              <ul class="bullets">
+                <li>Video-based course delivery, structured assessments, certification issuance, subscription billing and access-code enrolment with multi-role workflows.</li>
+                <li>Caching, server-side pagination and query restructuring delivered a <strong>45% improvement in page load performance</strong>.</li>
+                <li>Integrated an external REST API for real-time user data synchronisation.</li>
+              </ul>
+              <div class="tags"><span class="tag">Laravel 10</span><span class="tag">Livewire</span><span class="tag">MySQL</span><span class="tag">Sanctum</span><span class="tag">Bootstrap 5</span><span class="tag">Queues</span></div>
+              <a class="proj-link" href="https://mittlearn.com/" target="_blank" rel="noopener noreferrer">Visit Mittlearn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card proj reveal">
+            <div class="proj-visual v2"><span class="glyph" aria-hidden="true">A</span><span class="badge">FinTech SaaS · BFSI</span></div>
+            <div class="proj-body">
+              <p class="period">July 2024 — Present</p>
+              <h3>AuditMitr</h3>
+              <p class="proj-kind">Debt Collection Audit Platform</p>
+              <p>BFSI-grade audit SaaS for financial institutions, where I was sole technical owner.</p>
+              <ul class="bullets">
+                <li>Real-time monitoring of collection agencies, repo-yards and branch operations through a centralised compliance dashboard with agency-hierarchy drill-down.</li>
+                <li>Audit governance: issue flagging, resolution tracking, audit trails and exportable compliance reports.</li>
+                <li>Onboarded and managed <strong>6+ BFSI enterprise clients</strong> within year one of launch.</li>
+                <li>Led product SEO — reached <strong>#1 AIO/GEO search ranking</strong>, the first QDegrees product to do so.</li>
+              </ul>
+              <div class="tags"><span class="tag">Laravel</span><span class="tag">Livewire</span><span class="tag">MySQL</span><span class="tag">REST APIs</span><span class="tag">RBAC</span><span class="tag">Search Console</span></div>
+              <a class="proj-link" href="https://auditmitr.qdegrees.com/index" target="_blank" rel="noopener noreferrer">Visit AuditMitr <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card proj reveal">
+            <div class="proj-visual v3"><span class="glyph" aria-hidden="true">L</span><span class="badge">Enterprise LMS</span></div>
+            <div class="proj-body">
+              <p class="period">2023 — Present</p>
+              <h3>LMSKey</h3>
+              <p class="proj-kind">Corporate Learning Management System</p>
+              <p>Multi-tenant enterprise LMS serving corporate clients on shared infrastructure.</p>
+              <ul class="bullets">
+                <li>Isolated data architecture supporting simultaneous multi-client operation without cross-tenant data leakage.</li>
+                <li>Configurable course builder, live class scheduling and real-time analytics (completion rates, assessment scores, learning-path progress), replacing manual HR reporting.</li>
+              </ul>
+              <div class="tags"><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">JWT</span><span class="tag">Eloquent</span><span class="tag">Blade</span><span class="tag">Queues</span><span class="tag">RBAC</span></div>
+              <a class="proj-link" href="https://lms.qdegrees.com/" target="_blank" rel="noopener noreferrer">Visit LMSKey <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card proj reveal">
+            <div class="proj-visual v4"><span class="glyph" aria-hidden="true">C</span><span class="badge">Compliance SaaS</span></div>
+            <div class="proj-body">
+              <p class="period">2022 — Present</p>
+              <h3>Checklistree</h3>
+              <p class="proj-kind">Enterprise Task &amp; Compliance Management</p>
+              <p>Hierarchical task and compliance inspection system replacing spreadsheet-based workflows.</p>
+              <ul class="bullets">
+                <li>Real-time status updates (Livewire / AJAX), nested assignment delegation, SLA deadline enforcement and automated escalation notifications.</li>
+                <li>Role-gated audit trails and exportable compliance reports with granular filtering.</li>
+              </ul>
+              <div class="tags"><span class="tag">Laravel</span><span class="tag">Livewire</span><span class="tag">AJAX</span><span class="tag">jQuery</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span></div>
+              <a class="proj-link" href="https://www.checklistree.com/" target="_blank" rel="noopener noreferrer">Visit Checklistree <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section id="highlights" aria-labelledby="hl-title">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="eyebrow">05 — Achievements</p>
+          <h2 class="title" id="hl-title">Highlights &amp; recognition</h2>
+        </div>
+        <div class="hl-grid">
+          <div class="card hl reveal"><div class="big grad">45%</div><p>Page load performance improvement on Mittlearn via caching, pagination and query restructuring.</p></div>
+          <div class="card hl reveal"><div class="big grad">20+</div><p>RESTful APIs developed with Laravel and Sanctum.</p></div>
+          <div class="card hl reveal"><div class="big grad">6+</div><p>BFSI enterprise clients onboarded and managed on AuditMitr in year one.</p></div>
+          <div class="card hl reveal"><div class="big grad">#1</div><p>AIO/GEO search ranking for AuditMitr — a first for a QDegrees product.</p></div>
+          <div class="card hl reveal"><div class="big grad">500+</div><p>Active end users served by two production apps at Euonus IT Solutions.</p></div>
+        </div>
+
+        <div class="awards">
+          <article class="card award reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4zM17 5h3v2a3 3 0 01-3 3M7 5H4v2a3 3 0 003 3"/></svg></div>
+            <div><h3>QExcellence Champion Award · 2025</h3><p>QDegrees Services — highest internal recognition for engineering ownership and delivery excellence.</p></div>
+          </article>
+          <article class="card award reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></div>
+            <div><h3>QExcellence Dashing Debut Award · 2022</h3><p>QDegrees Services — recognised for exceptional ramp-up and high-impact delivery within the first year.</p></div>
+          </article>
+        </div>
+
+        <div class="edu">
+          <article class="card reveal"><h3><i></i>Education</h3><p><strong>Graduation &amp; Post Graduation</strong>, Jai Narain Vyas University (JNVU), Jodhpur · 2016 – 2020</p><p>5th District Merit — Senior Secondary Board Examination</p></article>
+          <article class="card reveal"><h3><i></i>Certifications</h3><p><strong>Web Development Master</strong> — Udemy (PHP, Laravel, Full-Stack Web Development)</p><p><strong>Project Management for Technology</strong> — QDegrees Services internal programme</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-box reveal">
+          <p class="eyebrow">06 — Contact</p>
+          <h2 id="contact-title">Let's work together.</h2>
+          <p>Hiring for a Laravel or backend role, or have a SaaS product, API or performance problem to solve? I'd like to hear about it.</p>
+          <div class="contact-list">
+            <a class="contact-item" href="mailto:itdev.krishan@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <div><small>Email</small><span>itdev.krishan@gmail.com</span></div></a>
+            <a class="contact-item" href="https://www.linkedin.com/in/krishan-g/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9.75h4V21H3V9.75zM9.75 9.75h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.66 4.8 6.13V21h-4v-5.02c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4V9.75z"/></svg>
+              <div><small>LinkedIn</small><span>linkedin.com/in/krishan-g</span></div></a>
+            <a class="contact-item" href="tel:+918696259964">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+              <div><small>Phone</small><span>+91 86962 59964</span></div></a>
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <div><small>Location</small><span>Jaipur, Rajasthan, India</span></div></div>
+          </div>
+          <div class="cta-row" style="position:relative">
+            <a href="mailto:itdev.krishan@gmail.com?subject=Let%27s%20work%20together" class="btn btn-primary">Email me</a>
+            <a href="resume.html" class="btn" download="Krishan-Gopal-Resume.html">Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>
+        <p><strong>Krishan Gopal</strong> — Senior PHP Laravel Developer</p>
+        <p>© <span id="year">2026</span> Krishan Gopal. All rights reserved.</p>
+      </div>
+      <div class="foot-right">
+        <a class="icon-link" href="https://www.linkedin.com/in/krishan-g/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9.75h4V21H3V9.75zM9.75 9.75h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.66 4.8 6.13V21h-4v-5.02c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4V9.75z"/></svg></a>
+        <a class="icon-link" href="mailto:itdev.krishan@gmail.com" aria-label="Send email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+        <button class="to-top" id="toTop" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.body.classList.remove('no-js');
+      var nav = document.getElementById('nav');
+      var btn = document.getElementById('menuBtn');
+      var links = document.getElementById('navLinks');
+
+      function setMenu(open) {
+        links.classList.toggle('open', open);
+        nav.classList.toggle('menu-open', open);
+        btn.setAttribute('aria-expanded', String(open));
+      }
+      btn.addEventListener('click', function () { setMenu(!links.classList.contains('open')); });
+      links.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setMenu(false); btn.focus(); } });
+
+      function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 12); }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+      document.getElementById('toTop').addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        document.getElementById('home').setAttribute('tabindex', '-1');
+        document.getElementById('home').focus({ preventScroll: true });
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Reveal on scroll
+      var items = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        items.forEach(function (el, i) { el.style.transitionDelay = (i % 3) * 70 + 'ms'; io.observe(el); });
+      } else { items.forEach(function (el) { el.classList.add('in'); }); }
+
+      // Active nav link
+      var sections = ['about', 'skills', 'experience', 'projects', 'highlights', 'contact'].map(function (id) { return document.getElementById(id); });
+      var navAnchors = links.querySelectorAll('a');
+      if ('IntersectionObserver' in window) {
+        var so = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) {
+              navAnchors.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+            }
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        sections.forEach(function (s) { so.observe(s); });
+      }
+    })();
+  </script>
+</body>
+</html>
